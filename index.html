@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Sube tu foto y texto</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-firestore-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.13.1/firebase-storage-compat.js"></script>
+</head>
+<body>
+  <h1>Sube tu foto y tu texto</h1>
+  <p>Cualquiera con el enlace puede subir.</p>
+
+  <div id="formulario">
+    <input type="file" id="foto" accept="image/*">
+    <textarea id="texto" placeholder="Escribe un texto corto (máx 100 letras)"></textarea>
+    <button onclick="subir()">Subir</button>
+  </div>
+
+  <h2>Galería</h2>
+  <div id="lista"></div>
+
+  <script src="firebase.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
